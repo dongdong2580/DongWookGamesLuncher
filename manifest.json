@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "game_id": "game_a",
+  "name": "Game A",
+  "version": "1.2.0",
+  "release_date": "2026-12-18",
+  "channel": "stable",
+  "platform": {
+    "os": "windows",
+    "arch": "x64",
+    "min_os_version": "10.0.17763"
+  },
+  "engine": {
+    "name": "unity",
+    "version": "6000.0.32f1"
+  },
+  "min_launcher_version": "1.0.0",
+  "executable": "Game_A.exe",
+  "package": {
+    "format": "zip",
+    "url": "https://github.com/<ORG>/GamePlatform/releases/download/game_a-v1.2.0/Game_A-1.2.0-win-x64.zip",
+    "size_bytes": 148230912,
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "supports_range": true
+  },
+  "files": [
+    {
+      "path": "Game_A.exe",
+      "size_bytes": 654336,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "path": "Game_A_Data/globalgamemanagers",
+      "size_bytes": 1048576,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "size_bytes": 31457280,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "multiplayer": {
+    "enabled": true,
+    "min_players": 1,
+    "max_players": 4,
+    "protocol_version": 3,
+    "min_compatible_version": "1.2.0",
+    "host_migration": true,
+    "join_policy": "friends_or_invited"
+  },
+  "launch": {
+    "args_version": 1,
+    "supported_modes": ["solo", "host", "join"],
+    "ipc": "named_pipe",
+    "working_dir": ".",
+    "extra_args": []
+  },
+  "install": {
+    "install_dir_name": "Game_A",
+    "save_data_dir": "%LOCALAPPDATA%/GamePlatform/saves/game_a",
+    "preserve_on_uninstall": ["saves"]
+  },
+  "release_notes": "초기 안정 버전. 로비 UI 개선 및 호스트 이전 안정화."
+}
